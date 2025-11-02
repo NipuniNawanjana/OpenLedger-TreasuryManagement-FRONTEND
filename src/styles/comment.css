@@ -1,0 +1,22 @@
+.comment-base {
+    background-color: rgba(0, 0, 0, 0.425);
+    border-radius: 10px;
+    display: flex;
+    width: 100%;
+    flex-direction: column;
+    overflow-y: hidden;
+}
+
+.comment-base .new-comment {
+    display: flex;
+    padding: 5px;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+}
+
+.comment-base .loaded-comment {
+    display: flex;
+    flex-direction: column;
+    padding: 20px;
+}

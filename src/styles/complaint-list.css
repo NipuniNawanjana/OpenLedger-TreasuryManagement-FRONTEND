@@ -1,0 +1,12 @@
+.complaint-list-border {
+    width: 100%;
+    flex: 1 1 0;
+    padding: 5px 10px;
+    display: flex;
+    flex-direction: column;
+    overflow-y: auto;
+}
+
+.complaint-list-border::-webkit-scrollbar {
+    display: none;
+}
